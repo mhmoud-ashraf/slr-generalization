@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "slr-generalization: Test instances for Generalizing
+  single-level relaxations for bilevel linear programs"
+message: "If you use these instances, please cite this repository."
+type: dataset
+authors:
+  - family-names: Ashraf
+    given-names: Mahmoud
+    affiliation: University of Pittsburgh
+    email: mam1371@pitt.edu
+repository-code: https://github.com/mhmoud-ashraf/slr-generalization
+license: CC-BY-4.0
+date-released: 2026-04-03
